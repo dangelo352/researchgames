@@ -1,0 +1,122 @@
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\DBXV2.exe
+C:\WINDOWS\SYSTEM32\ntdll.dll
+C:\WINDOWS\System32\KERNEL32.DLL
+C:\WINDOWS\System32\KERNELBASE.dll
+C:\WINDOWS\System32\WS2_32.dll
+C:\WINDOWS\System32\RPCRT4.dll
+C:\WINDOWS\System32\bcrypt.dll
+C:\WINDOWS\System32\USER32.dll
+C:\WINDOWS\System32\win32u.dll
+C:\WINDOWS\System32\GDI32.dll
+C:\WINDOWS\System32\gdi32full.dll
+C:\WINDOWS\System32\msvcp_win.dll
+C:\WINDOWS\SYSTEM32\WINMM.dll
+C:\WINDOWS\System32\ucrtbase.dll
+C:\WINDOWS\System32\SHELL32.dll
+C:\WINDOWS\System32\wintypes.dll
+C:\WINDOWS\System32\combase.dll
+C:\WINDOWS\System32\ole32.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\steam_api64.dll
+C:\WINDOWS\System32\ADVAPI32.dll
+C:\WINDOWS\System32\msvcrt.dll
+C:\WINDOWS\System32\sechost.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\xgcore.dll
+C:\WINDOWS\System32\OLEAUT32.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\iggy_w64.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\render_pass_x64.dll
+C:\WINDOWS\SYSTEM32\WININET.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\oo2core_6_win64.dll
+C:\WINDOWS\SYSTEM32\MSVCP140.dll
+C:\WINDOWS\SYSTEM32\DINPUT8.dll
+C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll
+C:\WINDOWS\SYSTEM32\XINPUT1_3.dll
+C:\WINDOWS\SYSTEM32\dxgi.dll
+C:\WINDOWS\SYSTEM32\d3d11.dll
+C:\WINDOWS\SYSTEM32\d3dx11_43.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\EOSSDK-Win64-Shipping.dll
+C:\WINDOWS\SYSTEM32\D3DCOMPILER_43.dll
+C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll
+C:\WINDOWS\System32\IMM32.DLL
+C:\WINDOWS\SYSTEM32\inputhost.dll
+C:\WINDOWS\SYSTEM32\CoreMessaging.dll
+C:\WINDOWS\System32\bcryptPrimitives.dll
+C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+C:\Program Files (x86)\Steam\steamclient64.dll
+C:\WINDOWS\System32\SHLWAPI.dll
+C:\WINDOWS\System32\CRYPT32.dll
+C:\WINDOWS\System32\imagehlp.dll
+C:\WINDOWS\System32\PSAPI.DLL
+C:\WINDOWS\System32\SETUPAPI.dll
+C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+C:\WINDOWS\SYSTEM32\VERSION.dll
+C:\WINDOWS\SYSTEM32\MSWSOCK.dll
+C:\WINDOWS\SYSTEM32\Secur32.dll
+C:\Program Files (x86)\Steam\tier0_s64.dll
+C:\Program Files (x86)\Steam\vstdlib_s64.dll
+C:\WINDOWS\SYSTEM32\cfgmgr32.DLL
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL
+C:\WINDOWS\System32\shcore.dll
+C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll
+C:\WINDOWS\SYSTEM32\windows.storage.dll
+C:\WINDOWS\SYSTEM32\dxcore.dll
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll
+C:\WINDOWS\SYSTEM32\msasn1.dll
+C:\WINDOWS\SYSTEM32\cryptnet.dll
+C:\WINDOWS\SYSTEM32\wldp.dll
+C:\WINDOWS\SYSTEM32\drvstore.dll
+C:\WINDOWS\SYSTEM32\devobj.dll
+C:\WINDOWS\System32\wintrust.dll
+C:\WINDOWS\System32\CRYPTSP.dll
+C:\WINDOWS\system32\rsaenh.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvgpucomp64.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll
+C:\WINDOWS\SYSTEM32\POWRPROF.dll
+C:\WINDOWS\SYSTEM32\UMPDC.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll
+C:\WINDOWS\system32\nvspcap64.dll
+C:\WINDOWS\SYSTEM32\profapi.dll
+C:\WINDOWS\SYSTEM32\ntmarta.dll
+C:\WINDOWS\system32\uxtheme.dll
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvppex.dll
+C:\WINDOWS\System32\MSCTF.dll
+C:\WINDOWS\SYSTEM32\textinputframework.dll
+C:\WINDOWS\SYSTEM32\HID.DLL
+C:\WINDOWS\System32\clbcatq.dll
+C:\WINDOWS\system32\wbem\wbemprox.dll
+C:\WINDOWS\SYSTEM32\wbemcomn.dll
+C:\WINDOWS\system32\wbem\wbemsvc.dll
+C:\WINDOWS\system32\wbem\fastprox.dll
+C:\WINDOWS\SYSTEM32\amsi.dll
+C:\WINDOWS\SYSTEM32\USERENV.dll
+C:\Program Files\Malwarebytes\Anti-Malware\mbamsi64.dll
+C:\WINDOWS\SYSTEM32\NETAPI32.dll
+C:\WINDOWS\SYSTEM32\MPR.dll
+C:\WINDOWS\SYSTEM32\AUTHZ.dll
+C:\WINDOWS\SYSTEM32\sfc.dll
+C:\WINDOWS\SYSTEM32\NETUTILS.DLL
+C:\WINDOWS\SYSTEM32\sfc_os.DLL
+C:\WINDOWS\SYSTEM32\gpapi.dll
+C:\Program Files\Malwarebytes\Anti-Malware\offreg.dll
+C:\WINDOWS\SYSTEM32\XAudio2_7.dll
+C:\WINDOWS\System32\MMDevApi.dll
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL
+C:\Windows\System32\Windows.UI.dll
+C:\WINDOWS\SYSTEM32\avrt.dll
+D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\EOSSDK-Win64-Real.dll
+C:\WINDOWS\SYSTEM32\WINHTTP.dll
+C:\WINDOWS\System32\NSI.dll
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+C:\WINDOWS\system32\napinsp.dll
+C:\WINDOWS\system32\pnrpnsp.dll
+C:\WINDOWS\SYSTEM32\DNSAPI.dll
+C:\WINDOWS\System32\winrnr.dll
+C:\WINDOWS\system32\wshbth.dll
+C:\WINDOWS\system32\nlansp_c.dll
+C:\WINDOWS\SYSTEM32\dwmapi.dll
+C:\WINDOWS\SYSTEM32\WINNSI.DLL
+C:\WINDOWS\SYSTEM32\CoreUIComponents.dll

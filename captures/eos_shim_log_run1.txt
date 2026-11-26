@@ -1,0 +1,3 @@
+shim: LoadLibraryA(D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\EOSSDK-Win64-Real.dll) = 00007FFBAD5C0000
+shim: ready, 668 exports resolved
+OVERRIDE GetAntiCheatClientInterface(00000295FEE53170) -> 00007FFC2D9BBBA0 (fake)

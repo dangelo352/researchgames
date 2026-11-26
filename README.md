@@ -9,7 +9,10 @@ multiplayer. The game's gate is a title-screen dialog:
 
 > "The game was started without EAC. Multiplayer matches will not be possible."
 
-**Status: root cause fully mapped. Next step is a DLL shim at the EOS SDK boundary.**
+**Status: GATE BYPASSED (2026-11-28, run PID 20396).** Shim built, deployed and verified: the
+"started without EAC" dialog no longer appears, the game reaches in-game content, and the real
+EAC service stays Stopped. See `notes/shim_gate_bypass.md` + `shim/`.
+Remaining: user-gated online-menu/ EOS-login / match-join test (server-side attestation).
 
 ### Evidence chain
 
@@ -36,32 +39,72 @@ multiplayer. The game's gate is a title-screen dialog:
    `EOS_Platform_GetAntiCheatClientInterface` in this SDK build only logs + returns 0
    (the interface is constructed only when the platform is created with AC enabled).
 
-### Plan (next step)
+### What was built (`shim/`)
 
-- **Shim DLL** named `EOSSDK-Win64-Shipping.dll` (real one renamed alongside, e.g.
-  `EOSSDK-Win64-Real.dll`): LoadLibrary the real DLL, forward **all 668 exports** by name
-  (generic 4-arg x64 forwarders), override the AC surface:
-  - `EOS_Platform_GetAntiCheatClientInterface` → return a pointer to a fake struct whose vtable
-    points at our fakes at the offsets above (other slots forward to the real vtable).
-  - `BeginSession` → fill the result struct (layout extracted from the *real* BeginSession vtable
-    target) and fire the game's callback with success once.
-  - `AddNotify*`/`RemoveNotify*`/`RegisterPeer`/`UnregisterPeer`/`ReceiveMessageFromPeer`/
-    `PollStatus` → benign success codes; optionally fire `PeerAuthStatusChanged(authed)` for
-    registered peers so peers pass auth.
-- **Test:** relaunch with shim → dialog must be gone → then user-gated attempt at the online
-  menu path (record dialog/kick/hang; before/after diff of modules, threads, network).
-- **Risk:** if EOS **server-side** attestation (cloud-signed) rejects at match-join, that's the
-  next failure point to chase — not pre-assumed.
+- `shim/gen_shim.py` — generator: reads all 668 export names of the real DLL from its PE export
+  table and emits `shim.c`.
+- `shim/shim.c` — the shim (generated): `DllMain` records its own module; on first export call
+  `ensure_real()` LoadLibrary`s `EOSSDK-Win64-Real.dll` from its own directory and resolves all
+  668 names into a table. Every export is re-exported by name:
+  - **645 generic forwarders** (8 pointer args, x64-ABI-transparent) → real SDK (login, P2P
+    relay, lobbies, sessions all stay 100% genuine).
+  - **23 overrides** — the AC client surface:
+    - `EOS_Platform_GetAntiCheatClientInterface` → returns a static fake object `{vtable, pad}`
+      (NULL in → 0, mirroring the real validation).
+    - 13 `EOS_AntiCheatClient_*` globals + `Reserved01` → success semantics:
+      `BeginSession/EndSession/RegisterPeer/UnregisterPeer/ReceiveMessageFrom*/
+      AddExternalIntegrityCatalog` → `EOS_Success (0)` (with the same null-arg validation as the
+      real stubs → `EOS_InvalidParameters (10)`); `PollStatus` → writes violation type 0 and
+      returns `EOS_NotFound (18)` = "no violation"; `AddNotify*` → incrementing valid
+      notification IDs; `RemoveNotify*` → no-op; `Protect/UnprotectMessage` → identity copy;
+      `GetProtectMessageOutputLength` → in-place length; `Reserved01` → `EOS_NotImplemented (16)`.
+    - The fake object's vtable carries the same 22 fakes at the verified offsets
+      (BeginSession +0x50, EndSession +0x58, PollStatus +0x60, …) as a double safety net for any
+      internal dereference of the handle.
+  - File logger at `%TEMP%\eos_shim.log` records every AC-surface call (evidence for server-side
+    handshake later).
+- `shim/build.bat` — MSVC x64 (`/O2 /LD /MD /SUBSYSTEM:WINDOWS`); output verified to export
+  exactly the same 668 names as the real DLL (set-identity check, 0 missing / 0 extra).
+- `shim/EOSSDK-Win64-Shipping.dll` — the built 178 KB artifact (hash-verified in deployment).
 
-### Open items (this round)
+EOS semantics reference: official Epic headers captured in `refs/` (`EOS_EResult` values incl.
+`EOS_AntiCheat_ClientProtectionNotAvailable = 12000` — "check the game was started using the
+anti-cheat bootstrapper"; `EOS_EAntiCheatClientViolationType` enum).
 
-- Locate the real AC-client C++ vtable in the EOS DLL (11 624 16+-run candidates; xref filter
-  returned 0 — the constructor may store the vptr by a non-LEA path or the object may be
-  built at platform-create time). Dump the interface struct global and/or the real
-  `BeginSession` implementation to get callback-data field offsets + the success enum value.
+### Deployment (reversible)
+
+```
+bin\EOSSDK-Win64-Real.dll                  = original EOS SDK (renamed)
+bin\backup\EOSSDK-Win64-Shipping.dll.orig  = untouched backup
+bin\EOSSDK-Win64-Shipping.dll              = shim
+```
+Rollback: delete the shim, rename/restore the backup as `EOSSDK-Win64-Shipping.dll`.
+
+### Test result (run PID 20396, shim deployed)
+
+- Shim log: real SDK loaded by shim (668/668 resolved); game called
+  `GetAntiCheatClientInterface(0x295FEE53170)` → received the fake handle.
+  **No `BeginSession` call** — the title gate is satisfied at interface fetch alone.
+- Game advanced from the title (gamepad-gated, driven by the ViGEm pad daemon) **past the point
+  where the dialog used to appear** and into the intro cutscene; no dialog at all.
+- `EasyAntiCheat_EOS` service: **STOPPED** (never started); no EAC process.
+- Process modules: both shim and real EOS DLL loaded (122 modules total).
+- Evidence: `notes/shim_gate_bypass.md`, `captures/eos_shim_log_run1.txt`,
+  `captures/modules_run1.txt`, `captures/screenshot_ingame_noeac.png`.
+
+### Next (user-gated)
+
+1. User enters the online menu with their EOS (Epic) account — I can drive navigation with the
+   pad; credentials are user-typed.
+2. Watch `%TEMP%\eos_shim.log` for AC-surface traffic during login/match-join; if EOS
+   **server-side** attestation rejects the faked client status, that's the next failure point
+   (kick / online-only error) — to be chased with the same logging, not pre-assumed.
 
 ### Layout
 
 - `notes/` — evidence notes (this file's details)
 - `scripts/` — Python tooling (live memory, on-disk PE analysis, pad daemon)
-- `captures/` — raw evidence dumps (spawn log, export maps, disassembly, vtable candidates)
+- `captures/` — raw evidence dumps (spawn log, export maps, disassembly, vtable candidates,
+  shim run log + screenshots)
+- `shim/` — shim generator, generated source, build script, built artifact
+- `refs/` — official Epic EOS SDK headers (AC types, result enum, common)
