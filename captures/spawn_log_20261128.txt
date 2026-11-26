@@ -1,0 +1,144 @@
+04:51:03.641 killed previous DBXV2
+04:51:03.929 baseline EAC_EOS service: Stopped
+04:51:03.986 launched DBXV2.exe pid=55828
+04:51:04.445 NEWPROC pid=55828 ppid=51684 name=DBXV2.exe cmd="D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\DBXV2.exe" 
+04:51:04.907 NEWPROC pid=58272 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:05.349 NEWPROC pid=53268 ppid=58272 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:05.350 NEWPROC pid=40148 ppid=58272 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:07.472 NEWPROC pid=46108 ppid=29316 name=gameoverlayui64.exe cmd="C:\Program Files (x86)\Steam\gameoverlayui64.exe" -pid 55828 -steampid 29316 -manuallyclearframes 0 -gameid 454650
+04:51:07.473 NEWPROC pid=14548 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:07.474 NEWPROC pid=43952 ppid=14548 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:10.472 NEWPROC pid=53576 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:10.902 NEWPROC pid=49840 ppid=53576 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:10.904 NEWPROC pid=41760 ppid=53576 name=tasklist.exe cmd=
+04:51:12.958 NEWPROC pid=45032 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:16.246 NEWPROC pid=39880 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:16.247 NEWPROC pid=47316 ppid=39880 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:16.248 NEWPROC pid=33716 ppid=39880 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:18.757 NEWPROC pid=52092 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:18.758 NEWPROC pid=58284 ppid=52092 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:18.759 NEWPROC pid=55672 ppid=52092 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:21.638 NEWPROC pid=47576 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:21.639 NEWPROC pid=57968 ppid=47576 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:21.639 NEWPROC pid=49764 ppid=47576 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:24.075 NEWPROC pid=39352 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:24.076 NEWPROC pid=2780 ppid=39352 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:24.077 NEWPROC pid=25572 ppid=39352 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:25.793 NEWPROC pid=57196 ppid=2264 name=MoUsoCoreWorker.exe cmd=
+04:51:25.793 NEWPROC pid=25420 ppid=1804 name=svchost.exe cmd=
+04:51:26.203 NEWPROC pid=41460 ppid=1100 name=RuntimeBroker.exe cmd=C:\Windows\System32\RuntimeBroker.exe -Embedding
+04:51:26.204 NEWPROC pid=58712 ppid=1804 name=sppsvc.exe cmd=
+04:51:27.041 NEWPROC pid=14096 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:27.444 NEWPROC pid=55928 ppid=14096 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:27.445 NEWPROC pid=51360 ppid=14096 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:29.477 NEWPROC pid=11972 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:29.912 NEWPROC pid=42536 ppid=11972 name=conhost.exe cmd=
+04:51:29.912 NEWPROC pid=28612 ppid=11972 name=tasklist.exe cmd=
+04:51:32.741 NEWPROC pid=57548 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:32.742 NEWPROC pid=11480 ppid=57548 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:32.743 NEWPROC pid=47928 ppid=57548 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:33.574 NEWPROC pid=40656 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:51:33.994 NEWPROC pid=4148 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:51:33.995 NEWPROC pid=51648 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:51:35.238 NEWPROC pid=57128 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:35.239 NEWPROC pid=58824 ppid=57128 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:35.239 NEWPROC pid=33336 ppid=57128 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:38.108 NEWPROC pid=59132 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:38.556 NEWPROC pid=55276 ppid=59132 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:38.557 NEWPROC pid=7544 ppid=59132 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:40.652 NEWPROC pid=6616 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:40.653 NEWPROC pid=48480 ppid=6616 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:40.653 NEWPROC pid=31628 ppid=6616 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:44.020 NEWPROC pid=50256 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:44.020 NEWPROC pid=54656 ppid=50256 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:44.021 NEWPROC pid=38264 ppid=50256 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:46.105 NEWPROC pid=3492 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:46.106 NEWPROC pid=47136 ppid=3492 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:46.526 NEWPROC pid=47152 ppid=3492 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:48.540 NEWPROC pid=48504 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:51:49.384 NEWPROC pid=56236 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:49.384 NEWPROC pid=15044 ppid=56236 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:51.914 NEWPROC pid=50972 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:51.915 NEWPROC pid=55996 ppid=50972 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:51.916 NEWPROC pid=35400 ppid=50972 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:51:54.809 NEWPROC pid=56576 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:51:55.237 NEWPROC pid=50416 ppid=56576 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:55.238 NEWPROC pid=58756 ppid=56576 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:51:57.227 NEWPROC pid=35948 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:51:57.636 NEWPROC pid=33476 ppid=35948 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:51:57.638 NEWPROC pid=57512 ppid=35948 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:00.946 NEWPROC pid=58664 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:00.947 NEWPROC pid=11960 ppid=58664 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:00.948 NEWPROC pid=16236 ppid=58664 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:03.040 NEWPROC pid=36132 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:03.041 NEWPROC pid=7876 ppid=36132 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:03.042 NEWPROC pid=44688 ppid=36132 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:06.203 NEWPROC pid=54120 ppid=43952 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:06.203 NEWPROC pid=33564 ppid=43952 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:08.711 NEWPROC pid=57144 ppid=41760 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:11.640 NEWPROC pid=58260 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:12.085 NEWPROC pid=48620 ppid=58260 name=conhost.exe cmd=
+04:52:12.086 NEWPROC pid=57448 ppid=58260 name=tasklist.exe cmd=
+04:52:14.186 NEWPROC pid=49756 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:14.187 NEWPROC pid=48772 ppid=49756 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:14.187 NEWPROC pid=35628 ppid=49756 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:17.372 NEWPROC pid=58016 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:17.373 NEWPROC pid=25020 ppid=58016 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:19.855 NEWPROC pid=47496 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:19.856 NEWPROC pid=49564 ppid=47496 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:19.856 NEWPROC pid=43224 ppid=47496 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:22.773 NEWPROC pid=52912 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:22.774 NEWPROC pid=38444 ppid=52912 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:22.774 NEWPROC pid=10452 ppid=52912 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:25.232 NEWPROC pid=7320 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:25.233 NEWPROC pid=55280 ppid=7320 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:25.234 NEWPROC pid=21048 ppid=7320 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:28.402 NEWPROC pid=57012 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:28.403 NEWPROC pid=51028 ppid=57012 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:28.404 NEWPROC pid=48248 ppid=57012 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:30.872 NEWPROC pid=13600 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:30.873 NEWPROC pid=3152 ppid=13600 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:30.874 NEWPROC pid=54112 ppid=13600 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:33.826 NEWPROC pid=58708 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:33.827 NEWPROC pid=58860 ppid=58708 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:33.827 NEWPROC pid=55744 ppid=58708 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:33.828 NEWPROC pid=57596 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:52:36.337 NEWPROC pid=55916 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:36.338 NEWPROC pid=29520 ppid=55916 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:36.339 NEWPROC pid=9928 ppid=55916 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:39.223 NEWPROC pid=560 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:39.223 NEWPROC pid=55748 ppid=560 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:39.639 NEWPROC pid=244 ppid=560 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:41.709 NEWPROC pid=54560 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:41.710 NEWPROC pid=31656 ppid=54560 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:42.135 NEWPROC pid=11636 ppid=54560 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:44.984 NEWPROC pid=39344 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:44.985 NEWPROC pid=55832 ppid=39344 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:45.414 NEWPROC pid=50100 ppid=39344 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:47.483 NEWPROC pid=55244 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:47.484 NEWPROC pid=48132 ppid=55244 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:47.485 NEWPROC pid=53520 ppid=55244 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:48.803 NEWPROC pid=49216 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:52:50.886 NEWPROC pid=55792 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:50.886 NEWPROC pid=4260 ppid=55792 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:50.887 NEWPROC pid=31316 ppid=55792 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:52:52.995 NEWPROC pid=12528 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:53.383 NEWPROC pid=53824 ppid=12528 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:53.384 NEWPROC pid=26376 ppid=12528 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:52:56.315 NEWPROC pid=3468 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:52:56.749 NEWPROC pid=39236 ppid=3468 name=conhost.exe cmd=
+04:52:56.750 NEWPROC pid=57356 ppid=3468 name=tasklist.exe cmd=
+04:52:58.821 NEWPROC pid=53264 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:52:58.821 NEWPROC pid=24128 ppid=53264 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:52:58.822 NEWPROC pid=57612 ppid=53264 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:53:02.140 NEWPROC pid=56472 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:53:02.141 NEWPROC pid=35956 ppid=56472 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:53:02.141 NEWPROC pid=50652 ppid=56472 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:53:04.198 NEWPROC pid=38076 ppid=41000 name=msedge.exe cmd="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --extension-process --renderer-sub-type=extension --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scal
+04:53:04.199 NEWPROC pid=34092 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq BlueStacks X.exe""
+04:53:04.200 NEWPROC pid=37060 ppid=34092 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:53:04.200 NEWPROC pid=37760 ppid=34092 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq BlueStacks X.exe"
+04:53:07.902 NEWPROC pid=49052 ppid=2372 name=cmd.exe cmd=C:\WINDOWS\system32\cmd.exe /d /s /c "tasklist /FI "IMAGENAME eq HD-Player.exe""
+04:53:07.903 NEWPROC pid=43968 ppid=49052 name=conhost.exe cmd=\??\C:\WINDOWS\system32\conhost.exe 0x4
+04:53:07.903 NEWPROC pid=46788 ppid=49052 name=tasklist.exe cmd=tasklist  /FI "IMAGENAME eq HD-Player.exe"
+04:53:08.315 monitor done

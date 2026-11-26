@@ -1,0 +1,206 @@
+=== EOS_Platform_GetAntiCheatClientInterface @rva=0x63dda0 ===
+  0x18063dda0  sub      rsp, 0x38
+  0x18063dda4  test     rcx, rcx
+  0x18063dda7  jne      0x18063ddd7
+  0x18063dda9  cmp      byte ptr [rip + 0xb3b4e8], 2
+  0x18063ddb0  jb       0x18063ddd0
+  0x18063ddb2  lea      rax, [rip + 0x915857]
+  0x18063ddb9  xor      edx, edx
+  0x18063ddbb  lea      r9d, [rcx + 2]
+  0x18063ddbf  mov      qword ptr [rsp + 0x20], rax
+  0x18063ddc4  lea      r8, [rip + 0xb3b4d5]
+  0x18063ddcb  call     0x180a6bf70
+  0x18063ddd0  xor      eax, eax
+  0x18063ddd2  add      rsp, 0x38
+  0x18063ddd6  ret      
+
+=== EOS_AntiCheatClient_BeginSession @rva=0x635920 ===
+  0x180635920  sub      rsp, 0x38
+  0x180635924  test     rcx, rcx
+  0x180635927  je       0x18063593c
+  0x180635929  test     rdx, rdx
+  0x18063592c  je       0x18063593c
+  0x18063592e  mov      rcx, qword ptr [rcx]
+  0x180635931  mov      rax, qword ptr [rcx]
+  0x180635934  add      rsp, 0x38
+  0x180635938  jmp      qword ptr [rax + 0x50]
+  0x18063593c  cmp      byte ptr [rip + 0xb43955], 2
+  0x180635943  jb       0x180635967
+  0x180635945  lea      rax, [rip + 0x9130a4]
+  0x18063594c  mov      r9d, 2
+  0x180635952  lea      r8, [rip + 0xb43947]
+  0x180635959  mov      qword ptr [rsp + 0x20], rax
+  0x18063595e  xor      edx, edx
+  0x180635960  xor      ecx, ecx
+  0x180635962  call     0x180a6bf70
+  0x180635967  mov      eax, 0xa
+  0x18063596c  add      rsp, 0x38
+  0x180635970  ret      
+
+=== EOS_AntiCheatClient_EndSession @rva=0x635980 ===
+  0x180635980  sub      rsp, 0x38
+  0x180635984  test     rcx, rcx
+  0x180635987  je       0x18063599c
+  0x180635989  test     rdx, rdx
+  0x18063598c  je       0x18063599c
+  0x18063598e  mov      rcx, qword ptr [rcx]
+  0x180635991  mov      rax, qword ptr [rcx]
+  0x180635994  add      rsp, 0x38
+  0x180635998  jmp      qword ptr [rax + 0x58]
+  0x18063599c  cmp      byte ptr [rip + 0xb438f5], 2
+  0x1806359a3  jb       0x1806359c7
+  0x1806359a5  lea      rax, [rip + 0x912fb4]
+  0x1806359ac  mov      r9d, 2
+  0x1806359b2  lea      r8, [rip + 0xb438e7]
+  0x1806359b9  mov      qword ptr [rsp + 0x20], rax
+  0x1806359be  xor      edx, edx
+  0x1806359c0  xor      ecx, ecx
+  0x1806359c2  call     0x180a6bf70
+  0x1806359c7  mov      eax, 0xa
+  0x1806359cc  add      rsp, 0x38
+  0x1806359d0  ret      
+
+=== EOS_AntiCheatClient_RegisterPeer @rva=0x635c80 ===
+  0x180635c80  sub      rsp, 0x38
+  0x180635c84  test     rcx, rcx
+  0x180635c87  je       0x180635c9f
+  0x180635c89  test     rdx, rdx
+  0x180635c8c  je       0x180635c9f
+  0x180635c8e  mov      rcx, qword ptr [rcx]
+  0x180635c91  mov      rax, qword ptr [rcx]
+  0x180635c94  add      rsp, 0x38
+  0x180635c98  jmp      qword ptr [rax + 0x98]
+  0x180635c9f  cmp      byte ptr [rip + 0xb435f2], 2
+  0x180635ca6  jb       0x180635cca
+  0x180635ca8  lea      rax, [rip + 0x913191]
+  0x180635caf  mov      r9d, 2
+  0x180635cb5  lea      r8, [rip + 0xb435e4]
+  0x180635cbc  mov      qword ptr [rsp + 0x20], rax
+  0x180635cc1  xor      edx, edx
+  0x180635cc3  xor      ecx, ecx
+  0x180635cc5  call     0x180a6bf70
+  0x180635cca  mov      eax, 0xa
+  0x180635ccf  add      rsp, 0x38
+  0x180635cd3  ret      
+
+=== EOS_AntiCheatClient_UnregisterPeer @rva=0x635ce0 ===
+  0x180635ce0  sub      rsp, 0x38
+  0x180635ce4  test     rcx, rcx
+  0x180635ce7  je       0x180635cff
+  0x180635ce9  test     rdx, rdx
+  0x180635cec  je       0x180635cff
+  0x180635cee  mov      rcx, qword ptr [rcx]
+  0x180635cf1  mov      rax, qword ptr [rcx]
+  0x180635cf4  add      rsp, 0x38
+  0x180635cf8  jmp      qword ptr [rax + 0xa0]
+  0x180635cff  cmp      byte ptr [rip + 0xb43592], 2
+  0x180635d06  jb       0x180635d2a
+  0x180635d08  lea      rax, [rip + 0x9130a1]
+  0x180635d0f  mov      r9d, 2
+  0x180635d15  lea      r8, [rip + 0xb43584]
+  0x180635d1c  mov      qword ptr [rsp + 0x20], rax
+  0x180635d21  xor      edx, edx
+  0x180635d23  xor      ecx, ecx
+  0x180635d25  call     0x180a6bf70
+  0x180635d2a  mov      eax, 0xa
+  0x180635d2f  add      rsp, 0x38
+  0x180635d33  ret      
+
+=== EOS_AntiCheatClient_ReceiveMessageFromPeer @rva=0x635d40 ===
+  0x180635d40  sub      rsp, 0x38
+  0x180635d44  test     rcx, rcx
+  0x180635d47  je       0x180635d5f
+  0x180635d49  test     rdx, rdx
+  0x180635d4c  je       0x180635d5f
+  0x180635d4e  mov      rcx, qword ptr [rcx]
+  0x180635d51  mov      rax, qword ptr [rcx]
+  0x180635d54  add      rsp, 0x38
+  0x180635d58  jmp      qword ptr [rax + 0xa8]
+  0x180635d5f  cmp      byte ptr [rip + 0xb43532], 2
+  0x180635d66  jb       0x180635d8a
+  0x180635d68  lea      rax, [rip + 0x912fa1]
+  0x180635d6f  mov      r9d, 2
+  0x180635d75  lea      r8, [rip + 0xb43524]
+  0x180635d7c  mov      qword ptr [rsp + 0x20], rax
+  0x180635d81  xor      edx, edx
+  0x180635d83  xor      ecx, ecx
+  0x180635d85  call     0x180a6bf70
+  0x180635d8a  mov      eax, 0xa
+  0x180635d8f  add      rsp, 0x38
+  0x180635d93  ret      
+
+=== EOS_AntiCheatClient_AddNotifyMessageToPeer @rva=0x635660 ===
+  0x180635660  sub      rsp, 0x38
+  0x180635664  test     rcx, rcx
+  0x180635667  je       0x180635681
+  0x180635669  test     rdx, rdx
+  0x18063566c  je       0x180635681
+  0x18063566e  test     r9, r9
+  0x180635671  je       0x180635681
+  0x180635673  mov      rcx, qword ptr [rcx]
+  0x180635676  mov      rax, qword ptr [rcx]
+  0x180635679  add      rsp, 0x38
+  0x18063567d  jmp      qword ptr [rax + 0x10]
+  0x180635681  cmp      byte ptr [rip + 0xb43c10], 2
+  0x180635688  jb       0x1806356ac
+  0x18063568a  lea      rax, [rip + 0x912e3f]
+  0x180635691  mov      r9d, 2
+  0x180635697  lea      r8, [rip + 0xb43c02]
+  0x18063569e  mov      qword ptr [rsp + 0x20], rax
+  0x1806356a3  xor      edx, edx
+  0x1806356a5  xor      ecx, ecx
+  0x1806356a7  call     0x180a6bf70
+  0x1806356ac  xor      eax, eax
+  0x1806356ae  add      rsp, 0x38
+  0x1806356b2  ret      
+
+=== EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged @rva=0x6357c0 ===
+  0x1806357c0  sub      rsp, 0x38
+  0x1806357c4  test     rcx, rcx
+  0x1806357c7  je       0x1806357e1
+  0x1806357c9  test     rdx, rdx
+  0x1806357cc  je       0x1806357e1
+  0x1806357ce  test     r9, r9
+  0x1806357d1  je       0x1806357e1
+  0x1806357d3  mov      rcx, qword ptr [rcx]
+  0x1806357d6  mov      rax, qword ptr [rcx]
+  0x1806357d9  add      rsp, 0x38
+  0x1806357dd  jmp      qword ptr [rax + 0x30]
+  0x1806357e1  cmp      byte ptr [rip + 0xb43ab0], 2
+  0x1806357e8  jb       0x18063580c
+  0x1806357ea  lea      rax, [rip + 0x912f9f]
+  0x1806357f1  mov      r9d, 2
+  0x1806357f7  lea      r8, [rip + 0xb43aa2]
+  0x1806357fe  mov      qword ptr [rsp + 0x20], rax
+  0x180635803  xor      edx, edx
+  0x180635805  xor      ecx, ecx
+  0x180635807  call     0x180a6bf70
+  0x18063580c  xor      eax, eax
+  0x18063580e  add      rsp, 0x38
+  0x180635812  ret      
+
+=== EOS_AntiCheatClient_AddNotifyClientIntegrityViolated @rva=0x635870 ===
+  0x180635870  sub      rsp, 0x38
+  0x180635874  test     rcx, rcx
+  0x180635877  je       0x180635891
+  0x180635879  test     rdx, rdx
+  0x18063587c  je       0x180635891
+  0x18063587e  test     r9, r9
+  0x180635881  je       0x180635891
+  0x180635883  mov      rcx, qword ptr [rcx]
+  0x180635886  mov      rax, qword ptr [rcx]
+  0x180635889  add      rsp, 0x38
+  0x18063588d  jmp      qword ptr [rax + 0x40]
+  0x180635891  cmp      byte ptr [rip + 0xb43a00], 2
+  0x180635898  jb       0x1806358bc
+  0x18063589a  lea      rax, [rip + 0x912d8f]
+  0x1806358a1  mov      r9d, 2
+  0x1806358a7  lea      r8, [rip + 0xb439f2]
+  0x1806358ae  mov      qword ptr [rsp + 0x20], rax
+  0x1806358b3  xor      edx, edx
+  0x1806358b5  xor      ecx, ecx
+  0x1806358b7  call     0x180a6bf70
+  0x1806358bc  xor      eax, eax
+  0x1806358be  add      rsp, 0x38
+  0x1806358c2  ret      
+
