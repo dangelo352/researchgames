@@ -12,8 +12,8 @@ import sys, struct
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import pefile
 
-REAL = r"D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\EOSSDK-Win64-Shipping.dll"
-OUT  = r"C:\Users\DAngelo\Documents\ChatGPT\xenoverse\researchgames\shim\shim.c"
+REAL = sys.argv[1] if len(sys.argv) > 1 else r"D:\SteamLibrary\steamapps\common\DB Xenoverse 2\bin\EOSSDK-Win64-Real.dll"
+OUT  = sys.argv[2] if len(sys.argv) > 2 else r"C:\Users\DAngelo\Documents\ChatGPT\xenoverse\researchgames\shim\shim.c"
 
 pe = pefile.PE(REAL)
 syms = pe.DIRECTORY_ENTRY_EXPORT.symbols
@@ -71,18 +71,36 @@ static void ensure_real(void) {
     if (!g_log) shim_log_init();
     char self[MAX_PATH];
     GetModuleFileNameA(g_self, self, MAX_PATH);
-    char* p = strrchr(self, '\\');
-    if (p) *(p + 1) = 0;
+    char dir[MAX_PATH];
+    strcpy(dir, self);
+    char* p = strrchr(dir, '\\');
+    if (p) *(p + 1) = 0; else dir[0] = 0;  // dir = "...\bin\" (with trailing backslash)
+    // strip trailing separators
+    size_t dl = strlen(dir);
+    while (dl > 0 && (dir[dl-1] == '\\' || dir[dl-1] == '/')) { dir[dl-1] = 0; dl--; }
+    // 1) same dir as shim (bin\)
     char real[MAX_PATH + 32];
-    snprintf(real, sizeof(real), "%sEOSSDK-Win64-Real.dll", self);
+    snprintf(real, sizeof(real), "%s\\EOSSDK-Win64-Real.dll", dir);
     g_real = LoadLibraryA(real);
     shim_log("shim: LoadLibraryA(%s) = %p\n", real, (void*)g_real);
+    // 2) fallback: parent directory (Content\ or game root)
+    if (!g_real) {
+        char parent[MAX_PATH];
+        strcpy(parent, dir);
+        char* pp = strrchr(parent, '\\');
+        if (pp) *pp = 0;
+        snprintf(real, sizeof(real), "%s\\EOSSDK-Win64-Real.dll", parent);
+        g_real = LoadLibraryA(real);
+        shim_log("shim: fallback LoadLibraryA(%s) = %p\n", real, (void*)g_real);
+    }
     if (g_real) {
         for (int i = 0; i < __N__; i++) {
             g_tbl[i] = (fgen)GetProcAddress(g_real, g_names[i]);
             if (!g_tbl[i]) shim_log("shim: WARN no real fn for %s\n", g_names[i]);
         }
         shim_log("shim: ready, %d exports resolved\n", __N__);
+    } else {
+        shim_log("shim: FATAL could not load Real in any fallback dir\n");
     }
     g_real_state = 2;
 }
